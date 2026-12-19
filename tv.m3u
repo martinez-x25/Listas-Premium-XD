@@ -20,32 +20,48 @@ https://joy.nx-pc.edge-apps.net/hls/c1l19-dm128-aophc-jlo6n.m3u8
 https://joy.nx-pc.edge-apps.net/hls/50l1p-9en4e-g05p7-n6588.m3u8
 #EXTINF:0 tvg-id="CANAL 26.ar" tvg-name="CANAL 26" CUID="10" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343427/vhidvtxodaxhsijzvbok.png" group-title="ALTERNATIVOS 2",CANAL 26
 https://joy.nx-pc.edge-apps.net/hls/l4bk3-m0kk9-e914k-dm053.m3u8
+#EXTINF:0 tvg-id="EL ONCE TV.ar" tvg-name="EL ONCE TV" CUID="14" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Isotipo_de_eltres_TV.png/960px-Isotipo_de_eltres_TV.png" group-title="ALTERNATIVOS 2",EL ONCE TV SALTA
+https://canal11saltatv.unpocodeawita.workers.dev
+#EXTINF:0 tvg-id="Canal8delMardelPlata.ar" tvg-name="CanalOchodelMardelplata" CUID="14" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Canal_8_Mar_del_Plata_%28Logo_2022_-_2%29.png/250px-Canal_8_Mar_del_Plata_%28Logo_2022_-_2%29.png" group-title="ALTERNATIVOS 2",EL ONCE TV SALTA
+https://canal11saltatv.unpocodeawita.workers.dev
 #EXTINF:-1 tvg-id="TelefeRosario.ar" tvg-name="CANAL 5 ROSARIO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Telefe_Rosario_%282018%29.png" group-title="ALTERNATIVOS 2",CANAL 5 ROSARIO
-http://cdn-zapster-ros.trapemn.tv:1935/zapster-transco/Canal5Rosario.stream/playlist.m3u8
+https://live.eu-north-1b.cf.dmcdn.net/sec2(lin-tHPwO-vY_AGPYE-Ri0xfZScyCn7aBQX_TRJ-q5DW2cw-4soPyulUgjK1hDYnrdswX3hmVmwaQG6kBdzBlJ6LnDJca2elqLAGkb1hzfxhqPIG2iWwQWvuymAVCpaRCYytHXNDpFsU9wb-FLivCicUipVhGI7rS-QUWsIhTmfq5swkuF7tQatjPhXcnJju)/dm/007/3/xaekt76/s/live-h264-480.m3u8
 #EXTINF:0 tvg-id="RTS.ar" tvg-name="RTS" CUID="11" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1714690363/e6qrjkrewqzvavedhic1.png" group-title="ALTERNATIVOS 2",RTS
 https://joy.nx-pc.edge-apps.net/hls/8hdof-e4mmh-nbj00-biga5.m3u8
-#EXTINF:0 tvg-id="RTS.ar" tvg-name="ElTresTv.ar" CUID="11" tvg-logo="https://tvlogo.org/argentina/eltres-tv-ar.png" group-title="ALTERNATIVOS 2",El Tres TV
+#EXTINF:0 tvg-id="Canal3Rosario.ar" tvg-name="Canal3Rosario" CUID="11" tvg-logo="https://tvlogo.org/argentina/eltres-tv-ar.png" group-title="ALTERNATIVOS 2",El Tres TV
 https://cdn5x.sensa.com.ar/output/ARR2/C3RH/playlist.m3u8
 #EXTINF:0 tvg-id="IP NOTICAS.ar" tvg-name="Argentina 12" CUID="12" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Argentina_12_%28Ar12%29_logo.png/960px-Argentina_12_%28Ar12%29_logo.png" group-title="ALTERNATIVOS 2",AR | 12
 https://joy.nx-pc.edge-apps.net/hls/hlo1k-hpi35-b12io-9ik48.m3u8
 #EXTINF:0 tvg-id="TELEFE SANTA FE.ar" tvg-name="TELEFE SANTA FE" CUID="13" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345039/k7wex8tz5j0sazltjb1n.png" group-title="ALTERNATIVOS 2",TELEFE SANTA FE
 https://joy.nx-pc.edge-apps.net/hls/367dd-bmd9o-85ha8-f468n.m3u8
+#EXTINF:-1 tvg-id="TelefeInternacional.ar" tvg-name="TELEFE INTERNACIOANL" tvg-logo="https://iptvstudio.pages.dev/logos/TV/Am%C3%A9rica%20del%20Sur/Argentina/telefe-internacional.png" group-title="ALTERNATIVOS 2",TELEFE INTERNACIONAL
+https://cdnbarinas.tvzamora.com/telefe/index.m3u8
 #EXTINF:0 tvg-id="EL TRECE SATELITAL.ar" tvg-name="EL TRECE SATELITAL" CUID="14" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345193/qp8dffd1cyk93u2guoqx.png" group-title="ALTERNATIVOS 2",EL TRECE SATELITAL
 https://joy.nx-pc.edge-apps.net/hls/e5df7-k5p3m-2m2nf-jnd7m.m3u8
 #EXTINF:0 tvg-id="AMERICA TV INTERIOR.ar" tvg-name="AMERICA TV INTERIOR" CUID="15" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343193/yfswhrfentg6ldidmvkd.png" group-title="ALTERNATIVOS 2",AMERICA TV INTERIOR
 https://joy.nx-pc.edge-apps.net/hls/6d4cm-ihgob-f3k27-31j97.m3u8
 #EXTINF:0 tvg-id="EL NUEVE INTERIOR.ar" tvg-name="EL NUEVE INTERIOR" CUID="16" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343409/r6vbn4n6dfsem4thbh7g.png" group-title="ALTERNATIVOS 2",EL NUEVE INTERIOR
 https://joy.nx-pc.edge-apps.net/hls/nlpbp-d0k2m-gn1k-35cj1.m3u8
+#EXTINF:0 tvg-id="EL NUEVE.ar" tvg-name="EL NUEVE" CUID="16" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343409/r6vbn4n6dfsem4thbh7g.png" group-title="ALTERNATIVOS 2",EL NUEVE
+https://nameless-resonance-f644.javimarki.workers.dev/12.m3u8
 #EXTINF:0 tvg-id="TV PUBLICA.ar" tvg-name="TV PUBLICA" CUID="17" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nuevo_logo_de_la_Televisi%C3%B3n_P%C3%BAblica_%28en_color_y_sin_fondo%29.png/960px-Nuevo_logo_de_la_Televisi%C3%B3n_P%C3%BAblica_%28en_color_y_sin_fondo%29.png" group-title="ALTERNATIVOS 2",CANAL 7
 https://cdn-zapster-ros.trapemn.tv:1936/zapster-hls/tvpublica.stream/chunks.m3u8
 #EXTINF:0 tvg-id="NET TV.ar" tvg-name="NET TV" CUID="18" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345761/lrd1rhajbdywgjzhslkb.png" group-title="ALTERNATIVOS 2",NET TV
 https://joy.nx-pc.edge-apps.net/hls/lb0ol-ailc9-5k80-j4fj6.m3u8
+#EXTINF:0 tvg-id="RadioAM750.ar" tvg-name="RADIO 750" CUID="18" tvg-logo="https://yt3.googleusercontent.com/lMBBFqolx5Vst3QDdndpmIVIg6lAj2FXKwwhEaOmCXB-GtewqhWPqZuc4R4rdjEAek-bKnuUiQ=s900-c-k-c0x00ffffff-no-rj" group-title="ALTERNATIVOS 2",RADIO AM 750
+https://nameless-resonance-f644.javimarki.workers.dev/125.m3u8
+#EXTINF:0 tvg-id="ElDestapeTV.ar" tvg-name="El Destape" CUID="18" tvg-logo="https://yt3.googleusercontent.com/Vj0r5JD9nAk6o_YuvqUflObjedKjXHmbL4iptEUfsbtPUbxsrPJlqErc4f6j_8JS5JfFVLT_PQ=s900-c-k-c0x00ffffff-no-rj" group-title="ALTERNATIVOS 2",El Destape
+https://nameless-resonance-f644.javimarki.workers.dev/1.m3u8
+#EXTINF:0 tvg-id="Radio10.ar" tvg-name="Radio 10" CUID="18" tvg-logo="https://yt3.googleusercontent.com/JNgRg6pXRhwOdpUI6VEGU9fxmE7o8ztlEPqnQa0_aHAG7oOrpv7_uw8wcbSoebARXQwJRjDo0Q=s900-c-k-c0x00ffffff-no-rj" group-title="ALTERNATIVOS 2",RADIO 10
+https://nameless-resonance-f644.javimarki.workers.dev/4.m3u8
 #EXTINF:0 tvg-id="URBANA PLAY.ar" tvg-name="URBANA PLAY" CUID="19" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1744903581/xawt97jb550pdq5sxu0y.png" group-title="ALTERNATIVOS 2",URBANA PLAY
 https://joy.nx-pc.edge-apps.net/hls/3dn0g-j9clp-hngk7-ki23g.m3u8
 #EXTINF:0 tvg-id="CIUDAD MAGAZINE.ar" tvg-name="CIUDAD MAGAZINE" CUID="20" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d5/Ciudad_magazine_logo.png" group-title="ALTERNATIVOS 2",CIUDAD MAGAZINE
 https://joy.nx-pc.edge-apps.net/hls/6i9pl-i9pbb-nlbod-db19m.m3u8
-#EXTINF:0 tvg-id="TYC SPORTS.ar" tvg-name="TYC SPORTS" CUID="21" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345246/bkxx3r33ra53vmbwc1qp.png" group-title="ALTERNATIVOS 2",TYC SPORTS
-https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
+#EXTINF:0 tvg-id="EL TRECE INTERNACIONAL.ar" tvg-name="EL TRECE INTERNACIONAL" CUID="20" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345193/qp8dffd1cyk93u2guoqx.png" group-title="ALTERNATIVOS 2",EL TRECE INTERNACIONAL
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
+#EXTINF:0 tvg-id="TYC SPORTS.ar" tvg-name="TYC SPORTS" CUID="21" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684345246/bkxx3r33ra53vmbwc1qp.png" group-title="ALTERNATIVOS 2",TYC SPORTS SD
+https://cdn1.intercom.cdn.moderntv.eu/intercom/stream/TYCSPORT/20-hls/live-media.m3u8?_cdn_attrs=account%3Dintercom%2Cresource%3DTYCSPORT_stream_l3&_cdn_session=675348653&_cdn_token=9ed24ccc3bbc6fdc0d69f2ce2be9bb5ac14ac176
 #EXTINF:0 tvg-id="FOX SPORTS.ar" tvg-name="FOX SPORTS" CUID="22" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344065/kq9nkzim7pr4yk6cgjja.png" group-title="ALTERNATIVOS 2",FOX SPORTS
 https://joy.nx-pc.edge-apps.net/hls/e6m9n-cgl9e-o10kk-2o1bd.m3u8
 #EXTINF:0 tvg-id="FOX SPORTS 2.ar" tvg-name="FOX SPORTS 2" CUID="23" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344086/ga6vdlikxfa3c8puixeq.png" group-title="ALTERNATIVOS 2",FOX SPORTS 2
@@ -66,12 +82,14 @@ https://joy.nx-pc.edge-apps.net/hls/3ng17-nl903-o8epk-9kaij.m3u8
 https://joy.nx-pc.edge-apps.net/hls/km95e-pj51p-m2ci4-5nj03.m3u8
 #EXTINF:0 tvg-id="DEPORTV.ar" tvg-name="DEPORTV" CUID="31" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1749237097/ktodxvqmqpbo1lhl452v.png" group-title="ALTERNATIVOS 2",DEPORTV
 https://joy.nx-pc.edge-apps.net/hls/e1okh-afcc2-ejm6-h8gdj.m3u8
-#EXTINF:0 tvg-id="CABLEVIDEO EVENTOS.ar" tvg-name="CABLEVIDEO EVENTOS" CUID="32" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1747771091/p66yptgchm9w1mp2vlgd.png" group-title="ALTERNATIVOS 2",CABLEVIDEO EVENTOS
+#EXTINF:0 tvg-id="CABLEVIDEO EVENTOS.ar" tvg-name="CABLEVIDEO EVENTOS" CUID="32" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1747771091/p66yptgchm9w1mp2vlgd.png" group-title="ALTERNATIVOS 2",CABLEVIDEO EVENTOS SANTA FE
 https://joy.nx-pc.edge-apps.net/hls/m8hok-nellb-e6mo6-n858e.m3u8
 #EXTINF:0 tvg-id="TNT SPORTS PREMIUM.ar" tvg-name="TNT SPORTS PREMIUM" CUID="32" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFGKqUAU9_m8xAypVgs44ZuoQCaMoaXAMvLHC0YRY_bD6LLYCTFXLw18eYTN1zV2TkR1P3E4mIPlyYus7nOEkk0ws29Gc2uyQj-X_0-qvWsxa5NAGE7lnCsJMThrgOoBdE930AxpzpXQyHfkr2M3oBvFUvKXvTt-Yo-5uBmbHUTzwKntbgwJhcTrF0nEs/s200/472970723_600071056130905_7686830705336578560_n.png" group-title="ALTERNATIVOS 2",TNT SPORTS PREMIUM
 https://joy.nx-pc.edge-apps.net/hls/hg35c-k15n6-nn351-lje0m.m3u8
-#EXTINF:0 tvg-id="ESPN PREMIUM.ar" tvg-name="ESPN PREMIUM" CUID="32" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifAvhv6KpqU-k2oz-q8WYx-4xxhQ-VFb-6v6uE5w9e9xGiLTVqfnvuj_VLFJfhnQU3G6oZrGNupI5rv9WRM-_GSsZpi9zdqIpT2ZHMx0BOP7lev64k0FSzLWOGV1mHY1VmsOXENBihGDWlbO6Jy52LfGALpDEDiLU0NhPZziVvowWf0RvIX0xluoF_M-k/s200/789-removebg-preview.png" group-title="ALTERNATIVOS 2",ESPN PREMIUM
+#EXTINF:0 tvg-id="ESPN PREMIUM.ar" tvg-name="ESPN PREMIUM" CUID="32" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifAvhv6KpqU-k2oz-q8WYx-4xxhQ-VFb-6v6uE5w9e9xGiLTVqfnvuj_VLFJfhnQU3G6oZrGNupI5rv9WRM-_GSsZpi9zdqIpT2ZHMx0BOP7lev64k0FSzLWOGV1mHY1VmsOXENBihGDWlbO6Jy52LfGALpDEDiLU0NhPZziVvowWf0RvIX0xluoF_M-k/s200/789-removebg-preview.png" group-title="ALTERNATIVOS 2",ESPN PREMIUM ARGENTINA
 https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8
+#EXTINF:0 tvg-id="ESPN PREMIUM.cl" tvg-name="ESPN PREMIUM" CUID="32" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifAvhv6KpqU-k2oz-q8WYx-4xxhQ-VFb-6v6uE5w9e9xGiLTVqfnvuj_VLFJfhnQU3G6oZrGNupI5rv9WRM-_GSsZpi9zdqIpT2ZHMx0BOP7lev64k0FSzLWOGV1mHY1VmsOXENBihGDWlbO6Jy52LfGALpDEDiLU0NhPZziVvowWf0RvIX0xluoF_M-k/s200/789-removebg-preview.png" group-title="ALTERNATIVOS 2",ESPN PREMIUM CHILE
+http://190.93.224.42/ESPN-PREMIUM/index.m3u8
 #EXTINF:0 tvg-id="DISNEY CHANNEL.ar" tvg-name="DISNEY CHANNEL" CUID="33" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343539/hbtoaryt4rspl7nuvo5f.png" group-title="ALTERNATIVOS 2",DISNEY CHANNEL
 https://joy.nx-pc.edge-apps.net/hls/g0hl8-7cc8c-58lnc-8d80n.m3u8
 #EXTINF:0 tvg-id="DISNEY JR.ar" tvg-name="DISNEY JR." CUID="34" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343555/qquu2rgawhx5vewx5k5s.png" group-title="ALTERNATIVOS 2",DISNEY JR.
@@ -84,6 +102,8 @@ https://joy.nx-pc.edge-apps.net/hls/9649e-56dn4-4b1g5-dilf.m3u8
 https://joy.nx-pc.edge-apps.net/hls/gpn0p-h6fp8-7689p-kkcc6.m3u8
 #EXTINF:0 tvg-id="PAKA PAKA.ar" tvg-name="PAKA PAKA" CUID="38" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344683/o5wmeruzw6cwdozlkb64.png" group-title="ALTERNATIVOS 2",PAKA PAKA
 https://joy.nx-pc.edge-apps.net/hls/fmk71-o60f6-lb4p-jbad9.m3u8
+#EXTINF:0 tvg-id="DISCOVERY KIDS.ar" tvg-name="DISCOVERY KIDS" CUID="38" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344683/o5wmeruzw6cwdozlkb64.png" group-title="ALTERNATIVOS 2",DISCOVERY KIDS LAT
+https://cdn1.intercom.cdn.moderntv.eu/intercom/stream/DISCOVERYKIDS/20-hls/live-media.m3u8?_cdn_attrs=account%3Dintercom%2Cresource%3DDISCOVERYKIDS_stream_vl&_cdn_session=675345917&_cdn_token=8bcb028713b0697e1b173eda880a58ff57926600
 #EXTINF:0 tvg-id="BABY TV.ar" tvg-name="BABY TV" CUID="39" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684343332/k6apxdxseirljmuvoctg.png" group-title="ALTERNATIVOS 2",BABY TV
 https://joy.nx-pc.edge-apps.net/hls/6onej-bja31-d1m6a-99and.m3u8
 #EXTINF:0 tvg-id="CANAL INFANTIL.ar" tvg-name="CANAL INFANTIL" CUID="40" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684348314/yvbj7oz3ujktnle6so2a.png" group-title="ALTERNATIVOS 2",CANAL INFANTIL
@@ -176,6 +196,8 @@ https://joy.nx-pc.edge-apps.net/hls/f9em3-fn7h4-a75fc-c056h.m3u8
 https://joy.nx-pc.edge-apps.net/hls/hhdd2-k3ik5-m2ha3-1b8pb.m3u8
 #EXTINF:0 tvg-id="DISCOVERY HOME&HEALTH.ar" tvg-name="DISCOVERY HOME&HEALTH" CUID="83" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344394/cq5nr0zp7kdh1mdi2mrv.png" group-title="ALTERNATIVOS 2",DISCOVERY HOME&HEALTH
 https://joy.nx-pc.edge-apps.net/hls/5ea6f-88j6g-p7811-p312n.m3u8
+#EXTINF:0 tvg-id="DISCOVERY HOME&HEALTH.ar" tvg-name="DISCOVERY HOME&HEALTH" CUID="83" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344394/cq5nr0zp7kdh1mdi2mrv.png" group-title="ALTERNATIVOS 2",DISCOVERY HOME&HEALTH FHD
+https://cdn1.intercom.cdn.moderntv.eu/intercom/stream/DISCOVERYHOMEandHEALTH/20-hls/live-media.m3u8?_cdn_attrs=account%3Dintercom%2Cresource%3DDISCOVERYHOMEandHEALTH_stream_wl&_cdn_session=675345829&_cdn_token=a7a0b67e58945fb549ae660c3f2df972465ceec5
 #EXTINF:0 tvg-id="TRAVEL XP.ar" tvg-name="TRAVEL XP" CUID="84" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684347549/lh2ojz3jqohgkhbdmpkf.png" group-title="ALTERNATIVOS 2",TRAVEL XP
 https://joy.nx-pc.edge-apps.net/hls/hp6dm-89cho-6n1l-5f64l.m3u8
 #EXTINF:0 tvg-id="NATGEO.ar" tvg-name="NATGEO" CUID="85" tvg-logo="http://res.cloudinary.com/doj39auqi/image/upload/v1684344660/ljfeibwcia0jp57u8v1a.png" group-title="ALTERNATIVOS 2",NATGEO
